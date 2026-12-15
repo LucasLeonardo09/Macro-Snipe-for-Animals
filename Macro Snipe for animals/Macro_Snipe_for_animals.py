@@ -1,13 +1,3 @@
-"""
-Macro Snipe - Treino (Snipe for Animals)
-Clica automaticamente nos botoes roxos com a maozinha (inclusive os que ficam meio
-escondidos atras da barra "NEXT").
-
-Instalar:  pip install customtkinter mss opencv-python numpy
-Rodar:     python macro_snipe.py
-F6 liga: a janela some e aparece um aviso na tela (o mouse atravessa ele).
-F6 de novo: para o macro e a janela volta.
-"""
 import ctypes
 import sys
 import threading
